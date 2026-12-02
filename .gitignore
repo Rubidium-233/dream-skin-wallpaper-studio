@@ -1,0 +1,12 @@
+active-theme/
+cdp-profile/
+images/
+themes/
+wallpaper-studio-install/
+state.json
+paused
+theme-preferences.json
+config.before-dream-skin*
+*.log
+*.exe
+*.zip

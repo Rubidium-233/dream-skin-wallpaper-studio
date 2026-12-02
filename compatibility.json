@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "addonVersion": "0.1.0",
+  "upstreamVersion": "1.5.21",
+  "upstreamCommit": "6fc42df48a6a5365011f55cc349e20c038e56d1d",
+  "files": [
+    {
+      "path": "wallpaper-studio/bridge.mjs",
+      "baseSha256": null,
+      "baseCrLfSha256": null,
+      "addonSha256": "604d69aeea53901356a8af57899c29175c241eae7fb3eee21fbb9a8d6821f9b8"
+    },
+    {
+      "path": "wallpaper-studio/panel.js",
+      "baseSha256": null,
+      "baseCrLfSha256": null,
+      "addonSha256": "29b3bd3a8c1126d3e73f386a799cb5c396c7c68dd0798053d2e5561ccd3080c1"
+    },
+    {
+      "path": "wallpaper-studio/store.ps1",
+      "baseSha256": null,
+      "baseCrLfSha256": null,
+      "addonSha256": "5ec48b93b1d9fa1cc6f57bf87623806fff9cac4d9a83e1af5c1a74fec8dfcc81"
+    },
+    {
+      "path": "engine/assets/dream-skin.css",
+      "baseSha256": "6cd518f4f4a2a17ccb7f4bfcf03ecf73fb3f74e9d8f3c9788751aba06f46c828",
+      "baseCrLfSha256": "2a03ca201efd9b52f7e14a748216367be37f4e5f8fdbe9c818653b3477ab247d",
+      "addonSha256": "32697165d2d5446f175e2ad0f03e1d42b8d5003860dde71bc51525b82a635631"
+    },
+    {
+      "path": "engine/assets/renderer-inject.js",
+      "baseSha256": "576c52af236d251e815c3398a8a8da419287e1281ebf2e05718ddd9fadb248cc",
+      "baseCrLfSha256": "3cb946b915174d52940ac238205f7a1a89b9e2c60145ec3b2b6ebfa11983aaa6",
+      "addonSha256": "f164782fd0d0988854bcc1d265a400e2ca00b1041224d4989f6a29018a03da83"
+    },
+    {
+      "path": "engine/assets/safe-css-policy.json",
+      "baseSha256": "c784dd3a16d71395fca0b2695047395dc6f951f44df962284976faeb0b3ea551",
+      "baseCrLfSha256": "333e2a70175e1c83f94c11e525bf4368c4e950041b9ca2be7e4508878d319c2b",
+      "addonSha256": "cf65066efce21c984e569a6c2d04bd2877f0c977ecdc756b47913513bf9f421d"
+    },
+    {
+      "path": "engine/assets/safe-css-validator.mjs",
+      "baseSha256": "98a626655a4167ba0bbbff5eab96e78de7a5a74371e4a4ff6d8ac15211e5b24e",
+      "baseCrLfSha256": "bb1f518c69fa407881de85f324294756c81d327157702808aa63c3839936440a",
+      "addonSha256": "74194e4fa732c5faa6d8002f445c3fcdf7d9d4c1ac83940efef2f107a6efc88a"
+    },
+    {
+      "path": "engine/scripts/injector.mjs",
+      "baseSha256": "cbb6ad44cee6c5bfbed6f98d9c181069aa8deb5812e6b212d2a744233063badb",
+      "baseCrLfSha256": "962041da9de23a9e29dd38568e8c54ea3b200dce37ff3a450cb09b8152583c90",
+      "addonSha256": "8042abb4cdf7a785b1d7444b392a029aacab67722606f9b7babeb1eb94ce86ce"
+    }
+  ]
+}
